@@ -1,71 +1,152 @@
-# Nigerian Language Translator
 
-languages = {
-    "1": "Hausa",
-    "2": "Igbo",
-    "3": "Cross River (Efik)",
-    "4": "Tiv",
-    "5": "Fulani (Fulfulde)"
-}
 
-# English words and their translations
-
-translations = {
-
-    "Hausa": {
-        "water": "ruwa",
-        "food": "abinci",
-        "house": "gida",
-        "book": "littafi",
-        "hello": "sannu"
+dictionary = {
+    "fatherland": {
+        "Hausa": "Ƙasar uba",
+        "Igbo": "Ala nna",
+        "Efik": "Obio",
+        "Tiv": "Tar u dedoo",
+        "Fulani": "Leydi"
     },
-
-    "Igbo": {
-        "water": "mmiri",
-        "food": "nri",
-        "house": "ụlọ",
-        "book": "akwụkwọ",
-        "hello": "ndewo"
+    "brother": {
+        "Hausa": "Ɗan'uwa",
+        "Igbo": "Nwanne nwoke",
+        "Efik": "Eyen eka eren",
+        "Tiv": "Ter",
+        "Fulani": "Bamɗo"
     },
-
-    "Cross River (Efik)": {
-        # Add 20 English words and their Efik translations here
+    "sister": {
+        "Hausa": "Yar'uwa",
+        "Igbo": "Nwanne nwanyị",
+        "Efik": "Eyen eka anwan",
+        "Tiv": "Ter",
+        "Fulani": "Bamɗo"
     },
-
-    "Tiv": {
-        # Add 20 English words and their Tiv translations here
+    "market": {
+        "Hausa": "Kasuwa",
+        "Igbo": "Ahịa",
+        "Efik": "Urua",
+        "Tiv": "Ityough",
+        "Fulani": "Luumo"
     },
-
-    "Fulani (Fulfulde)": {
-        # Add 20 English words and their Fulfulde translations here
+    "money": {
+        "Hausa": "Kuɗi",
+        "Igbo": "Ego",
+        "Efik": "Okuk",
+        "Tiv": "Mkaan",
+        "Fulani": "Kudi"
+    },
+    "river": {
+        "Hausa": "Kogi",
+        "Igbo": "Osimiri",
+        "Efik": "Inyan",
+        "Tiv": "Ugbema",
+        "Fulani": "Maayo"
+    },
+    "fire": {
+        "Hausa": "Wuta",
+        "Igbo": "Ọkụ",
+        "Efik": "Ukot",
+        "Tiv": "Inyaregh",
+        "Fulani": "Yiite"
+    },
+    "sun": {
+        "Hausa": "Rana",
+        "Igbo": "Anyanwụ",
+        "Efik": "Usen",
+        "Tiv": "Yange",
+        "Fulani": "Naange"
+    },
+    "moon": {
+        "Hausa": "Wata",
+        "Igbo": "Ọnwa",
+        "Efik": "Offiong",
+        "Tiv": "Ikyav",
+        "Fulani": "Lewru"
+    },
+    "star": {
+        "Hausa": "Tauraro",
+        "Igbo": "Kpakpando",
+        "Efik": "Mbre",
+        "Tiv": "Ikyav",
+        "Fulani": "Kawtal"
+    },
+    "tree": {
+        "Hausa": "Itace",
+        "Igbo": "Osisi",
+        "Efik": "Etii",
+        "Tiv": "Iva",
+        "Fulani": "Lekki"
+    },
+    "farm": {
+        "Hausa": "Gona",
+        "Igbo": "Ugbo",
+        "Efik": "Ufọk utom",
+        "Tiv": "Ityough",
+        "Fulani": "Naatirde"
+    },
+    "teacher": {
+        "Hausa": "Malami",
+        "Igbo": "Onye nkuzi",
+        "Efik": "Ekpep owo",
+        "Tiv": "Or kpaa",
+        "Fulani": "Jannginoowo"
+    },
+    "student": {
+        "Hausa": "Ɗalibi",
+        "Igbo": "Nwa akwụkwọ",
+        "Efik": "Eyen ufok nwed",
+        "Tiv": "Or kpaa kwagh",
+        "Fulani": "Jannguɗo"
+    },
+    "chair": {
+        "Hausa": "Kujera",
+        "Igbo": "Oche",
+        "Efik": "Akpakaha",
+        "Tiv": "Ityough",
+        "Fulani": "Jooɗorde"
+    },
+    "table": {
+        "Hausa": "Tebur",
+        "Igbo": "Tebụl",
+        "Efik": "Okpokoro",
+        "Tiv": "Ityough",
+        "Fulani": "Taabal"
+    },
+    "road": {
+        "Hausa": "Hanya",
+        "Igbo": "Okporo ụzọ",
+        "Efik": "Usung",
+        "Tiv": "Ikyor",
+        "Fulani": "Laawol"
+    },
+    "rain": {
+        "Hausa": "Ruwan sama",
+        "Igbo": "Mmiri ozuzo",
+        "Efik": "Edim",
+        "Tiv": "Ushigh",
+        "Fulani": "Ndiyam"
+    },
+    "happiness": {
+        "Hausa": "Farin ciki",
+        "Igbo": "Ọṅụ",
+        "Efik": "Idara esit",
+        "Tiv": "Dooshima",
+        "Fulani": "Weltaare"
+    },
+    "peace": {
+        "Hausa": "Zaman lafiya",
+        "Igbo": "Udo",
+        "Efik": "Emem",
+        "Tiv": "Mimi",
+        "Fulani": "Jam"
     }
 }
 
-
-print("WELCOME TO NIGERIAN LANGUAGE TRANSLATOR")
-
-print("\nSelect a language:")
-
-for number, language in languages.items():
-    print(number + ". " + language)
-
-choice = input("\nEnter your language choice (1-5): ")
-
-if choice in languages:
-
-    selected_language = languages[choice]
-
-    print("\nYou selected:", selected_language)
-
-    word = input("Enter an English word: ").lower().strip()
-
-    if word in translations[selected_language]:
-
-        print("Translation:",
-              translations[selected_language][word])
-
-    else:
-        print("Sorry, this word is not available.")
-
-else:
-    print("Invalid selection. Please choose between 1 and 5.")
+def show_header():
+    print("\n" + "*" * 50)
+    print("       NIGERIAN MULTILINGUAL DICTIONARY")
+    print("*" * 50)
+    print("English to Nigerian Indigenous Languages")
+    print("Languages: Hausa | Igbo | Efik | Tiv | Fulani")
+    print("*" * 50)
