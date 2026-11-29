@@ -150,3 +150,42 @@ def show_header():
     print("English to Nigerian Indigenous Languages")
     print("Languages: Hausa | Igbo | Efik | Tiv | Fulani")
     print("*" * 50)
+
+
+
+
+
+
+
+# ==========================================
+# PERSON 3: LANGUAGE SELECTION MANAGER
+# ==========================================
+
+def show_languages():
+    print("\nSUPPORTED LANGUAGES")
+
+    languages = list(next(iter(dictionary.values())).keys())
+
+    for index, language in enumerate(languages, 1):
+        print(f"{index}. {language}")
+
+    return languages
+
+
+def choose_language():
+    languages = list(next(iter(dictionary.values())).keys())
+
+    while True:
+        show_languages()
+        selection = input("\nEnter language number: ").strip()
+
+        if selection.isdigit():
+            number = int(selection)
+
+            if 1 <= number <= len(languages):
+                return languages[number - 1]
+
+        print("Invalid choice. Try again.")
+
+
+
