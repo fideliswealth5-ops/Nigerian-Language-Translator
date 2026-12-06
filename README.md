@@ -33,19 +33,19 @@ The application provides a simple graphical interface where users can select the
 ## Application Screenshots
 
 ### Hausa Translation
-![Hausa Translation](screenshots/hausa.png)
+![Hausa Translation](screenshots/hausa.jpg)
 
 ### Igbo Translation
-![Igbo Translation](screenshots/igbo.png)
+![Igbo Translation](screenshots/igbo.jpg)
 
 ### Efik Translation
-![Efik Translation](screenshots/efik.png)
+![Efik Translation](screenshots/efik.jpg)
 
 ### Tiv Translation
-![Tiv Translation](screenshots/tiv.png)
+![Tiv Translation](screenshots/tiv.jpg)
 
 ### Fulani Translation
-![Fulani Translation](screenshots/fulani.png)
+![Fulani Translation](screenshots/fulani.jpg)
 
 ## How to Run
 
