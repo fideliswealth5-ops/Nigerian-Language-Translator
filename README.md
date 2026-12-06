@@ -49,14 +49,9 @@ The application provides a simple graphical interface where users can select the
 
 ## How to Run
 
-1. Clone the repository.
-2. Navigate into the project directory:
+1. Clone the repository
 
-```bash
-cd Language-Dictionary
-```
-
-3. Run the application:
+2. Run the application:
 
 ```bash
 python dropdown.py
