@@ -60,3 +60,12 @@ python dropdown.py
 ## Conclusion
 
 The Language Dictionary GUI demonstrates how Python and Tkinter can be used to develop simple desktop applications for promoting Nigerian indigenous languages through technology. It also provides practical experience in Python dictionaries, loops, functions, conditional statements, and graphical user interface development.
+
+
+
+
+
+#Contibutors
+1. Name :wealth fidelis Amos
+   Matric Number : BHU/26/04/05/0119
+   GitHub ID : fideliswealth5-ops
