@@ -1,6 +1,5 @@
 
-
-dictionary = {
+translations = {
     "fatherland": {
         "Hausa": "Ƙasar uba",
         "Igbo": "Ala nna",
