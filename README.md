@@ -24,6 +24,6 @@ GROUP MEMBERS...
    Matric Number : BHU/26/04/05/0119
    GitHub ID : fideliswealth5-ops
 
-2. Name:
-   Matric:BHU/26/04/
+2. Name:Grace Ochuole Agi
+   Matric:BHU/26/04/13/0001
    GitHub ID:graceagi151-prog
