@@ -29,8 +29,28 @@ GROUP MEMBERS...
 
 
 
-3. Name:Grace Ochuole Agi
+2. Name:Grace Ochuole Agi
 
    Matric:BHU/26/04/13/0001
 
    GitHub ID:graceagi151-prog
+
+
+3. Name: Adejoh Enyo Agnes
+ 
+   Matric number: Bhu/04/09/0049
+
+   GitHub ID: enyoagnesadejoh279-ops
+
+
+
+4. Name: Emmanuella Napoleon chizoba
+
+   Matric number: BHU/26/04/13/0009
+
+      
+   
+
+
+
+
